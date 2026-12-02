@@ -1,0 +1,361 @@
+JAN-EDUCATION – NHẬT KÝ CẬP NHẬT
+Repo: janeducation · Cách upload: chọn TẤT CẢ file trong thư mục này,
+kéo thả vào thư mục gốc của repo, ghi đè. (File CAP-NHAT.txt upload cũng được.)
+
+== 01/12/2026 (lần 12) – Thuật ngữ KCT: 2.511 → 5.112 từ, thêm 3 nhóm ==
+- Quét thêm JMdict với bộ từ khóa mới, lọc tay khoảng 6.000 mục ứng viên,
+  giữ 2.601 mục mới; không trùng từ Nhật với các từ đã có. Nghĩa tiếng Việt
+  do Jan-education viết; JP/EN từ JMdict (EDRDG, CC BY-SA 4.0).
+- Nhóm mới: An toàn lao động (102), Dụng cụ – thiết bị đo (128),
+  Đo lường – hình học (344).
+- Các nhóm tăng mạnh: Hồ sơ – hợp đồng 779, Khí thải (nhiệt, hóa chất,
+  ô nhiễm, cấp thoát nước) 613, Chế tạo 485, Vật liệu 411, Điện 354,
+  Thiết kế – tải trọng (gió, tuyết, động đất, dao động) 331, QC 293,
+  Vận chuyển – cảng 123.
+- File kct.js tăng lên khoảng 530 KB; trang vẫn chỉ hiện 200 từ mỗi lượt.
+File thay đổi: index.html, kct.js, sw.js
+
+== 01/12/2026 (lần 11) – Thuật ngữ KCT: 286 → 2.511 từ, thêm 3 nhóm ==
+- Nền tảng: từ điển mở JMdict (EDRDG, giấy phép CC BY-SA 4.0). Lấy từ tiếng
+  Nhật + cách đọc + nghĩa tiếng Anh từ JMdict; nghĩa tiếng Việt do Jan-
+  education viết. Đã lọc thủ công 5.916 mục ứng viên theo từ khóa ngành, bỏ
+  nghĩa lạc ngành (họp hội, hội họa, y khoa, tin học, âm nhạc…), giữ 2.225
+  mục mới, không trùng từ Nhật với 286 từ cũ.
+- Không dùng dữ liệu Mazii/ELSA (bản Pro chỉ cho dùng cá nhân, không cho
+  đăng lại). Anh tra chéo thuật ngữ trong Mazii/ELSA khi cần.
+- Nhóm mới: Xây dựng – nền móng (365), Cơ khí – máy móc (161), Điện (185).
+  Các nhóm cũ tăng: Hồ sơ 329, Khí thải – ống khói 231, Vật liệu 201,
+  Chế tạo 186, Thiết kế – tải trọng 160, Mái vòm – SVĐ 123…
+- Danh sách hiện 200 từ đầu, bấm "Xem thêm" để hiện tiếp (giữ trang nhanh
+  trên điện thoại). Mục từ JMdict ghi "Nguồn JP/EN: JMdict"; cuối trang có
+  dòng ghi công EDRDG theo đúng yêu cầu giấy phép.
+- Từ mới có ngay trong Luyện thẻ và mục 🔍 Tìm.
+File thay đổi: index.html, kct.js, sw.js
+
+== 01/12/2026 (lần 10) – Thuật ngữ KCT: 169 → 286 từ, thêm 4 nhóm ==
+- Mái vòm – SVĐ (27): giàn không gian, nút cầu, vỏ lưới, giàn ống, cắt giao
+  tuyến, nút đúc, mái màng, vòng nén/kéo, mái đóng mở, khán đài, nâng toàn
+  khối, trượt đẩy, tháp chống tạm, hạ kích, gối trượt/cao su…
+- Khí thải – ống khói (30): ống khói, ống gió, đường khói, damper, khớp giãn
+  nở, bảo ôn, lót chịu nhiệt, ăn mòn điểm sương, lọc bụi túi/tĩnh điện, FGD,
+  quạt hút, sàn thao tác, thang lồng, dao động xoáy gió, tháp giải nhiệt…
+- Thiết kế – tải trọng (30): các loại tải, tổ hợp tải, ULS/SLS, ứng suất cho
+  phép, nội lực, độ võng, góc chuyển vị tầng, các dạng oằn, độ mảnh, mỏi,
+  thuyết minh tính toán; số hiệu AS/NZS 1170.x, AS 4100, CSA S16, NBC, AIJ,
+  建築基準法.
+- Bản vẽ – đo đạc (30): ký hiệu hàn (AWS A2.4, ISO 2553, JIS Z 3021), các loại
+  bản vẽ, khung tên, revision, trắc đạc, máy toàn đạc, thủy bình, bật mực,
+  dây dọi, độ chính xác lắp dựng, quét laser 3D.
+- Các từ mới có trong Luyện thẻ và mục Tìm kiếm chung.
+File thay đổi: index.html, kct.js, sw.js
+
+== 01/12/2026 (lần 9) – Đợt 6: Revit + Acrobat chuyên sâu, Tìm kiếm chung, Thống kê tuần ==
+- Revit: 20 → 27 bài (thêm 7 bài kết cấu thép, nguồn Autodesk Revit 2027 Help):
+  Beam System (xà gồ/dầm phụ) · Giằng & Beam/Column Joins · Giàn (Truss) ·
+  Tab Steel: bản mã, bu lông, neo, hàn, đinh chống cắt · Cắt khoét: Shorten,
+  Cope, Corner Cut, Contour Cut · Connection Automation (Dynamo Player) ·
+  Chuyển sang Advance Steel (.smlx, đồng bộ).
+- Acrobat: 10 → 18 bài (nguồn helpx.adobe.com): Sửa chữ & hình · Xuất Word/
+  Excel · Bookmark · Số trang, Bates, watermark · Redact xóa thông tin mật ·
+  Layer bản vẽ CAD · Giảm dung lượng (PDF Optimizer) · Guided actions.
+  Mỗi bài mới đủ: bảng lệnh, các bước, lưu ý, ví dụ mẫu, 3 bài tập có
+  hướng dẫn, 4 câu kiểm tra, link tài liệu gốc.
+- Mục "🔍 Tìm" (#timkiem): một ô tìm cùng lúc trong bài học phần mềm,
+  169 thuật ngữ KCT, 8.117 từ tiếng Nhật N5–N1, 1.659 từ tiếng Anh; bấm kết
+  quả mở thẳng bộ từ/bài học. Tìm được cả khi gõ tiếng Việt không dấu.
+- Mục "Thống kê" (#thongke): 8 tuần gần nhất — số ngày học, XP Nihongo,
+  điểm hành trình English, bài + bài tập phần mềm tăng thêm; lịch sử thi thử
+  N1 và TOEIC. XP/điểm/bài theo tuần bắt đầu ghi từ bản này.
+- Civil 3D, SolidWorks giữ nguyên 15 bài (chưa mở rộng đợt này).
+File thay đổi: index.html, revit.js, acrobat.js, si.js (file mới),
+nihongo.html, english.html, sw.js
+
+== 01/12/2026 (lần 8) – Đợt 5: Bảng "Hôm nay học gì" + Sao lưu chung ==
+- Trang chủ Jan-education có bảng "Hôm nay học gì":
+  + Thẻ Nihongo: đếm ngược JLPT, chỉ tiêu hôm nay (từ vựng, Hán tự, ngữ pháp),
+    số từ ôn đến hạn, chặng hành trình Nhật Bản, điểm đề N1 gần nhất.
+  + Thẻ English: đếm ngược TOEIC, tiến độ TSL và số từ/ngày, ôn đến hạn,
+    sổ lỗi sai, chặng hành trình nước Mỹ, kết quả thi thử gần nhất.
+  + Chuỗi ngày học chung Nihongo + English, 14 ô ngày gần nhất, số ngày
+    học trong 30 ngày.
+  + Nút mở thẳng vào mục bên trong khóa (Ôn tập, Thi thử, Bài hôm nay,
+    Sổ lỗi sai) — đường dẫn dạng #nihongo/thithu, #english/homnay.
+  + Số liệu do Nihongo/English tự ghi tóm tắt mỗi khi học; nếu là số liệu
+    ngày cũ, bảng nhắc mở khóa để tính lại.
+- Sao lưu / khôi phục tất cả trong 1 file (jan-education-saoluu-ngày.json):
+  gồm Nihongo, English và các khóa phần mềm. Khôi phục = gộp, không xóa;
+  nhận cả file sao lưu riêng cũ của Nihongo/English.
+File thay đổi: index.html, nihongo.html, english.html, sw.js
+
+== 01/12/2026 (lần 7) – Đợt 4: Đề thi thử JLPT N1 đầy đủ (Đề 1) ==
+- Trang "Thi thử" của Nihongo có thêm "Đề N1 đầy đủ · cấu trúc như đề thật":
+  + 言語知識（文字・語彙・文法）・読解 110 phút, 聴解 55 phút (căn cứ jlpt.jp;
+    聴解 giảm 60 → 55 phút từ kỳ thi 12/2022).
+  + Số câu từng 問題 theo Guidebook chính thức (jlpt.jp):
+    漢字読み 6 · 文脈規定 7 · 言い換え類義 6 · 用法 6 · 文法形式の判断 10 ·
+    文の組み立て 5 · 文章の文法 5 · 内容理解 短文 4 / 中文 9 / 長文 4 ·
+    統合理解 3 · 主張理解 4 · 情報検索 2 (= 71 câu).
+    聴解 theo thông báo 05/08/2022: 課題理解 5 · ポイント理解 6 ·
+    概要理解 5 · 即時応答 11 · 統合理解 3 (= 30 câu).
+  + Báo điểm 3 phần (言語知識 / 読解 / 聴解, mỗi phần 0–60) và kiểm tra điều
+    kiện đỗ N1 của jlpt.jp: tổng ≥ 100/180 và mỗi phần ≥ 19. Điểm = tỉ lệ
+    đúng × 60, chỉ để ước lượng (JLPT thật dùng điểm quy đổi 尺度得点).
+  + Không hiện furigana trong đề. Phần nghe phát 1 lần, có tùy chọn
+    "cho nghe lại"; giọng nam/nữ khác cao độ. Xem lại câu sai kèm giải thích
+    tiếng Việt và script phần nghe.
+- Nội dung mới do Jan-nihongo tự soạn (không chép đề thật):
+  + 文字・語彙・文法: 7 文脈規定, 6 言い換え, 6 用法, 5 文の組み立て,
+    1 bài 文章の文法. 漢字読み và 文法形式 lấy ngẫu nhiên từ kho N1 sẵn có.
+  + 読解: 11 bài mới (4 短文, 3 中文, 1 長文, 1 統合理解 A/B, 1 主張理解,
+    1 情報検索) → tổng N1 hiện có 14 bài đọc (kể cả 3 bài cũ).
+  + 聴解: 30 câu đủ 5 dạng, nhiều tình huống công việc (xuất hàng, lắp thử,
+    an toàn công trường, cẩu).
+File thay đổi: nihongo.html, sw.js
+
+== 01/12/2026 (lần 6) – Đợt 3: Thuật ngữ kết cấu thép Việt – Anh – Nhật + Mẫu email ==
+- Mục mới "Thuật ngữ KCT" trên thanh menu Jan-education (#kct):
+  + Từ điển 169 thuật ngữ, 10 nhóm: cấu kiện, vật liệu, bu lông, hàn,
+    chế tạo, sơn – mạ, lắp dựng, kiểm tra – QC, hồ sơ, vận chuyển – thương mại.
+  + Mỗi từ: tiếng Việt – English – 日本語 có furigana, nút nghe (Anh/Nhật).
+  + Ghi số hiệu tiêu chuẩn để tra cứu (không trích nội dung): JIS G 3101/
+    3106/3136, JIS B 1186, JSS II 09, JIS Z 3060/3104/3801, JIS H 8641,
+    JASS 6; AS/NZS 5131, 1554.1, 1252, 4680, 2312, 3678, 3679.1, AS 2207;
+    CSA W59, W47.1, S16, G40.20/G40.21; AWS D1.1; ISO 8501-1, ISO 12944;
+    ASTM F3125, A123; Incoterms 2020.
+  + Tìm bằng tiếng Việt, Anh, Nhật, kana hoặc số hiệu tiêu chuẩn.
+- Luyện thẻ: 10 câu trắc nghiệm mỗi lượt, 4 hướng (Việt→Anh, Việt→Nhật,
+  Anh→Nhật, Nhật→Việt), chọn theo nhóm.
+- Mẫu email: 6 mẫu dự án bằng tiếng Anh và tiếng Nhật (kính ngữ), có nút
+  Sao chép và bảng 3 cụm câu cần nhớ (Anh – Nhật – Việt):
+  RFI · Đệ trình shop drawing · Báo cáo tiến độ tuần · NCR và khắc phục ·
+  Thông báo xuất hàng · Mời chứng kiến lắp thử.
+File thay đổi: index.html, kct.js (file mới), sw.js
+
+== 01/12/2026 (lần 5) – Đợt 2: Part 7 Đề 2 + Sổ lỗi sai + Lịch nhắc học ==
+- Part 7 bộ "Đề 2": 9 bài đơn, 2 bộ 2 đoạn, 3 bộ 3 đoạn = 54 câu (tự soạn,
+  chủ đề công việc: đơn hàng bu lông, diễn tập PCCC, kiểm định, chi phí công
+  tác, giá thép, phòng họp, khóa học hàn AWS D1.1...).
+  Thi thử có ô chọn "Bộ đọc hiểu Part 7: Đề 1 / Đề 2"; lịch sử ghi rõ đề.
+- Sổ lỗi sai (#loisai):
+  + Tự lưu câu sai từ Thi thử, Luyện đề Part 2–7 và bài Ngữ pháp, kèm
+    đoạn văn / lời nghe.
+  + Làm lại 10 câu mỗi lượt (ưu tiên câu cũ); đúng 2 lần liên tiếp thì xóa
+    khỏi sổ, sai lại thì đếm lại. Giữ tối đa 300 câu.
+  + Có nút vào sổ ở trang Ôn tập, trang kết quả thi thử và mục "Hôm nay".
+- Lịch nhắc học: trang "Hôm nay" có nút "Tải lịch nhắc (.ics)", chọn giờ
+  (mặc định 22:00), nhắc mỗi ngày đến ngày thi, báo trước 10 phút. Mở file
+  để thêm vào Lịch iPhone/Android, Outlook, Google Calendar.
+File thay đổi: english.html, sw.js
+
+== 01/12/2026 (lần 4) – Đợt 1: Thi thử TOEIC 200 câu + Kế hoạch 49 ngày ==
+- Mục mới "Thi thử" (#thithu) trên Jan-English, đúng cấu trúc TOEIC L&R
+  (căn cứ: ETS, IIBC): Nghe 100 câu / 45 phút, Đọc 100 câu / 75 phút.
+  P1 6 · P2 25 · P3 39 · P4 30 · P5 30 · P6 16 · P7 54 câu.
+  + Phần Nghe: mỗi bài phát 1 lần, không quay lại; Part 1–2 chỉ nghe.
+    Có tùy chọn "cho nghe lại" để luyện tập.
+  + Phần Đọc: đi lại tự do, có bảng câu hỏi; hết giờ tự nộp.
+  + 3 kiểu: Đề đầy đủ / Chỉ Nghe / Chỉ Đọc. Kết quả theo từng Part,
+    xem lại câu sai kèm giải thích và lời nghe. Lưu lịch sử 20 lần.
+  + Chấm theo số câu đúng, KHÔNG quy đổi ra thang 990 (ETS không công bố
+    bảng quy đổi chính thức).
+- Nội dung mới (tự soạn theo dạng đề):
+  + Part 1: 6 tranh tự vẽ (cẩu dầm, xem bản vẽ, pallet, văn phòng, hàn,
+    xe chở ống).
+  + Part 3: +7 hội thoại (tổng 13); Part 4: +4 bài nói (tổng 10).
+  + Part 7: +3 bài đơn, 2 bộ 2 đoạn, 3 bộ 3 đoạn (tổng 54 câu).
+  Các bài mới cũng có trong mục Luyện đề theo Part.
+- Trang "Hôm nay": thẻ Kế hoạch TOEIC.
+  + Đếm ngược ngày thi; số từ TSL mỗi ngày = từ chưa nhớ ÷ số ngày còn lại.
+  + 3 giai đoạn (đề xuất): trên 21 ngày nền tảng / 8–21 ngày luyện theo
+    Part / 7 ngày cuối nước rút. Thêm việc mỗi ngày: Part 5 (10 câu),
+    Nghe (Part 2 hoặc 3/4), Part 7 từ giai đoạn 2; Chủ nhật thi thử 1 phần;
+    đề đầy đủ vào ngày còn 7 và còn 3 ngày.
+File thay đổi: english.html, sw.js
+
+== 01/12/2026 (lần 3) – Trang chủ English: Hành trình nước Mỹ ==
+- Thêm hành trình 10 địa danh Mỹ, đi từ Đông sang Tây:
+  New York (Tượng Nữ thần Tự do) → Washington, D.C. → Thác Niagara →
+  Chicago (Willis Tower) → Núi Rushmore → Yellowstone → Grand Canyon →
+  Yosemite → San Francisco (Cầu Cổng Vàng) → Hawaii
+  (0 / 100 / 250 / 450 / 700 / 1000 / 1400 / 1900 / 2500 / 3200 điểm).
+- Điểm hành trình = 5 × từ đã nhớ + 20 × bài ngữ pháp + 10 × ngày học
+  (English không có XP nên tính từ tiến độ có sẵn).
+- Khung cảnh chặng hiện tại có chuyển động giống bản Nihongo: trời đổi theo
+  giờ, mây trôi, hiệu ứng theo mùa, kèm một câu giới thiệu.
+- Mỗi địa danh có 1 từ khóa tiếng Anh, kèm IPA (US) và nghĩa, bấm để nghe
+  (freedom, monument, waterfall, skyscraper, sculpture, geyser, canyon,
+  cliff, bridge, island).
+- Ô "Kỳ thi TOEIC" chuyển sang cột trái, dưới các nút.
+- Số liệu: Tượng Nữ thần Tự do 1886, cao khoảng 93 m cả bệ; Washington
+  Monument 169 m (1884); Willis Tower 442 m (1974); Rushmore 1927–1941;
+  Yellowstone 1872; Grand Canyon 446 km; Yosemite 1890; Golden Gate 1937,
+  nhịp chính 1.280 m; Hawaii là bang thứ 50 (1959).
+File thay đổi: english.html, sw.js
+
+== 01/12/2026 (lần 2) – Trang chủ Nihongo: Hành trình Nhật Bản ==
+- Thay "cây" bằng hành trình 10 địa danh Bắc → Nam theo XP:
+  札幌 → 松島 → 東京 → 富士山 → 名古屋 → 京都 → 奈良 → 大阪 → 宮島 → 沖縄
+  (0 / 100 / 250 / 450 / 700 / 1000 / 1400 / 1900 / 2500 / 3200 XP).
+- Khung cảnh chặng hiện tại có chuyển động: bầu trời đổi theo giờ
+  (bình minh / ngày / hoàng hôn / đêm), mây trôi, hiệu ứng theo mùa
+  (tuyết T12–T2, hoa anh đào T3–T5, lá đỏ T9–T11), kèm một câu giới thiệu.
+- Dải "Hành trình Bắc → Nam" trải đều 10 địa danh; bấm từng nơi để xem
+  giới thiệu; chặng hiện tại đánh dấu 現在地.
+- Hình địa danh do Jan-nihongo tự vẽ (SVG), số liệu giới thiệu: Phú Sĩ
+  3.776 m, Skytree 634 m, Đại Phật Nara khoảng 15 m…
+File thay đổi: nihongo.html, sw.js
+
+== 01/12/2026 – Mục tiêu JLPT N1 ==
+- Nihongo › Trang chủ: khung "Mục tiêu JLPT N1 · 4/7/2027":
+  + Đếm ngược số ngày tới ngày thi.
+  + Chỉ tiêu mỗi ngày cho Từ vựng N1 (2.775 từ), Hán tự N1 (1.232 chữ),
+    Ngữ pháp N1 (43 bài) = phần còn lại ÷ số ngày học mới; tự tính lại
+    mỗi ngày. "Hôm nay x / y" đếm số đã đánh dấu nhớ / đã làm trong ngày.
+  + Chừa 5 tuần cuối để ôn và thi thử (đổi được 0–8 tuần).
+  + Bấm từng dòng để vào thẳng bộ từ / Kanji N1 / bài ngữ pháp kế tiếp.
+  + Cài đặt: đổi cấp độ (N1–N5), ngày thi, số tuần ôn cuối.
+- Ngày 4/7/2027 là Chủ nhật đầu tháng 7 theo lịch thường lệ, chưa phải
+  lịch chính thức; sửa trong Cài đặt khi Ban tổ chức JLPT công bố.
+File thay đổi: nihongo.html, sw.js
+
+== 30/11/2026 (lần 7) – Qua lại, lên xuống ==
+- Thẻ từ (Nihongo, English, Ôn tập thông minh):
+  + Vuốt trái = thẻ sau, vuốt phải = thẻ trước, vuốt lên = Đã nhớ,
+    vuốt xuống = Chưa nhớ.
+  + Máy tính: phím ← → ↑ ↓; Space để lật thẻ.
+  + Thêm nút "‹ Thẻ trước" / "Thẻ sau ›" dưới mỗi thẻ.
+- Bài học (9 khóa + ngữ pháp Nihongo/English): thanh "← Bài trước ·
+  Bài k / N · Bài sau →" ở đầu và cuối bài; phím ← → để chuyển bài.
+- Hướng dẫn: thêm mục "Chuyển thẻ, chuyển bài nhanh".
+File thay đổi: index.html, nihongo.html, english.html, sw.js
+
+== 30/11/2026 (lần 6) – Chỉnh tốc độ & giọng đọc ==
+- Nihongo và English: nút loa "Giọng" ở góc trên phải mở bảng chỉnh:
+  + Tốc độ 0,5×–1,5× (thanh kéo) hoặc nút nhanh Rất chậm / Chậm / Vừa / Nhanh.
+  + Chọn giọng đọc có trên máy (tiếng Nhật / tiếng Anh), hoặc Tự động.
+  + Cao độ giọng; nút Nghe thử.
+  Áp dụng cho mọi chỗ phát âm: thẻ từ, Kaiwa, hội thoại, luyện đề, Phát âm.
+  Thiết lập lưu trên máy và nằm trong file sao lưu.
+- Hướng dẫn: thêm mục "Muốn đọc chậm hơn hoặc đổi giọng".
+File thay đổi: index.html, nihongo.html, english.html, sw.js
+
+== 30/11/2026 (lần 5) – Rà soát JLPT so với Mazii ==
+- Từ vựng N1: 2.699 → 2.775 từ. Đối chiếu bộ JLPT_Vocabulary (Bluskyo,
+  dữ liệu gốc tanos.co.uk): 692 mục chưa có, trong đó 611 mục chỉ là cách
+  viết khác của từ đã có (ví dụ 其れ = それ, 如何 = いかが); 81 mục thật sự
+  thiếu, bỏ 5 mục là biến thể Katakana → thêm 76 từ, nghĩa tiếng Việt
+  Jan-nihongo tự dịch.
+- Hán tự: giữ nguyên (N5 79, N4 166, N3 367, N2 367, N1 1.232 = đúng
+  danh sách mở của Jonathan Waller/tanos). 18 chữ chênh với Mazii không
+  có trong nguồn mở nào nên chưa thêm.
+- Ngữ pháp: 84/132/182/197/253 mẫu (JLPTsensei), 100% có bài học.
+File thay đổi: nihongo.html, sw.js
+
+== 30/11/2026 (lần 4) – Excel & MS Project đủ lộ trình ==
+- Excel: 15 → 21 bài, xếp lại theo thứ tự Cơ bản (9) → Nâng cao (6)
+  → Chuyên gia (6). Bài mới: Nhập liệu nhanh (AutoFill, Flash Fill);
+  Hàm chữ & ngày (TEXTJOIN, TEXTSPLIT, NETWORKDAYS.INTL); In ấn & PDF;
+  Goal Seek; LAMBDA; Macro.
+- MS Project: 12 → 19 bài, Cơ bản (6) → Nâng cao (7) → Chuyên gia (6).
+  Bài mới: View/Filter/Group/Timeline; Ràng buộc & Deadline; Loại
+  công việc (Work = Duration × Units); Quá tải & Leveling; Chi phí;
+  Earned Value (SPI, CPI); Master project & Resource pool.
+- Số "bài X" trong các bài cũ đã tự đổi theo thứ tự mới.
+- Nguồn: Microsoft Support (link trong từng bài).
+File thay đổi: index.html, excel.js, msproject.js
+
+== 30/11/2026 (lần 3) – AutoCAD bản quyền ==
+- AutoCAD: thêm 7 bài (31–37, cấp Chuyên gia) cho tính năng chỉ có ở
+  AutoCAD bản đầy đủ. Mỗi bài có ô "Yêu cầu" ghi rõ cần bản đầy đủ hay
+  cần cài Mechanical toolset:
+  31 Smart Blocks (BSEARCH/BCONVERT, BREPLACE, gợi ý vị trí)
+  32 Markup Import & Markup Assist (nhập PDF/ảnh comment của khách)
+  33 Trace & AutoCAD web/mobile (góp ý từ công trường)
+  34 Mechanical toolset: thư viện thép hình (AMSTLSHAP2D)
+  35 Mechanical toolset: ký hiệu hàn, liên kết bu lông, bảng lỗ
+  36 Mechanical toolset: BOM, balloon, bảng vật tư
+  37 3D cơ bản & trích bản vẽ 2D (PRESSPULL, SWEEP, VIEWBASE)
+- Nguồn: tài liệu AutoCAD 2027 và AutoCAD Mechanical 2027 toolset
+  trên help.autodesk.com (link trong từng bài).
+File thay đổi: index.html, autocad.js
+
+== 30/11/2026 (lần 2) ==
+- Sao lưu & đồng bộ (Nihongo, English): Sổ tay → "Tải file sao lưu" /
+  "Nhập file sao lưu". Nhập file sẽ GỘP tiến độ (từ đã nhớ, lịch ôn,
+  sổ tay, điểm), không xóa gì — dùng để chuyển giữa điện thoại và máy tính.
+- Thi thử JLPT:
+  + Phương án nhiễu kiểu đề thật: đọc kanji khác trường âm, âm đục,
+    っ, ゃゅょ; cách viết thay bằng chữ Hán đồng âm cùng cấp độ.
+  + Thêm phần Đọc hiểu (読解): 14 đoạn tự soạn N5–N1, mỗi đoạn 2 câu.
+- Furigana: đối chiếu với 6.683 từ trong kho JLPT, số từ hiện sai cách
+  đọc giảm từ 4.459 xuống 265 (còn lại là từ nhiều cách đọc như 今日
+  きょう/こんにち, 方 かた/ほう).
+- Hướng dẫn: thêm cách chuyển tiến độ giữa các máy.
+File thay đổi: index.html, nihongo.html, english.html, sw.js
+
+== 30/11/2026 (lần 1) – Khung Mazii / ELSA ==
+- Nihongo (khung kiểu Mazii):
+  + Ôn tập thông minh: lặp lại ngắt quãng 1-2-4-7-15-30-60 ngày, nút
+    Quên/Khó/Nhớ/Dễ; số từ đến hạn hiện trên menu "Ôn tập (n)".
+  + Sổ tay: nút ☆ trên thẻ từ; dán danh sách "từ | cách đọc | nghĩa"
+    (chép từ Mazii); học thẻ, kiểm tra, sao lưu.
+  + Thi thử JLPT N5–N1: 30 câu/30 phút (đọc kanji, cách viết, nghĩa,
+    ngữ pháp), chấm theo phần, xem lại đáp án. Đề tự luyện, không chính thức.
+  + Nút micro trên thẻ: đọc to để máy kiểm tra (Chrome/Edge).
+- English (khung kiểu ELSA):
+  + Phát âm 23 kỹ năng: 18 cặp âm khó với người Việt (cặp từ tối thiểu,
+    nghe – chọn, luyện nói bằng micro), đuôi -ed, đuôi -s/-es,
+    trọng âm từ (lấy từ phiên âm CMU trong kho), ngữ điệu, nối âm.
+  + Bài hôm nay: 5 việc mỗi ngày.
+  + Ôn tập thông minh + Sổ tay (dán "từ | phiên âm | nghĩa", ví dụ từ ELSA).
+- Khung chứa (index.html) cho phép micro trong khóa Nihongo/English;
+  trang Hướng dẫn cập nhật mục Nihongo & English và "Khi gặp lỗi".
+File thay đổi: index.html, nihongo.html, english.html, sw.js
+
+== 28/11/2026 (lần 6) ==
+- Thêm trang "? Hướng dẫn" (nút cuối thanh menu): 8 mục – bắt đầu 3 bước,
+  cài app, cấu trúc khóa, cách học một bài, Nihongo & English, tiến độ,
+  dùng để dạy, khi gặp lỗi.
+- Trang chủ: người mới vào thấy thanh gợi ý "Xem hướng dẫn" (bấm Ẩn để tắt).
+File thay đổi: index.html
+
+== 28/11/2026 (lần 5) ==
+- Sửa English trống trong app: app tự lấy bản mới nhất mỗi lần mở
+  (không còn hiện bản cũ lưu trong máy); English tự sửa dữ liệu tiến độ cũ
+  bị sai định dạng; nếu có lỗi sẽ hiện thông báo + nút Tải lại thay vì trang trống.
+File thay đổi: index.html, english.html, sw.js
+
+== 28/11/2026 (lần 4) ==
+- Ví dụ mẫu và "Xem hướng dẫn" của mọi bài tập: phím tắt hiển thị dạng phím;
+  thêm khung "Thao tác nhanh" – bấm lệnh, tọa độ, công thức để copy rồi dán
+  vào phần mềm; thêm "Tài liệu gốc" – bấm mở thẳng trang tài liệu chính hãng.
+File thay đổi: index.html
+
+== 28/11/2026 (lần 3) ==
+- Trang chủ: khối "Tiến độ học" làm lại – mỗi khóa có thanh tiến độ Bài học
+  và Bài tập, nút Bắt đầu / Học tiếp; thêm 4 ô tổng (khóa, bài học, bài tập,
+  khóa đang học).
+- Trang từng khóa: sửa lỗi chữ tiêu đề đè lên phần giới thiệu; thêm các ô
+  bài học / bài tập / số bài theo cấp / phiên bản.
+- English: sửa lỗi trang chủ English bị trống.
+File thay đổi: index.html, english.html
+(Cách upload không đổi: kéo thả toàn bộ thư mục.)
+
+== 28/11/2026 (lần 2) ==
+- Gom về 1 app: Jan-education chứa đủ Nihongo, English và 7 khóa phần mềm.
+- Repo janenglish / jannihongo chuyển hướng sang Jan-education.
+- English: sau khi kiểm tra từ vựng có nút sang bộ từ kế tiếp.
+
+== 28/11/2026 (lần 1) ==
+- Thêm 5 khóa: Civil 3D (15 bài), SolidWorks (15), Excel (15),
+  Adobe Acrobat (10), MS Project (12).
+- Mọi bài (kể cả AutoCAD 30, Revit 20) có: Ví dụ mẫu + 3 bài tập có
+  hướng dẫn (Dễ/Vừa/Khó) + ô "Đã làm xong".
+- Logo mới (mèo – núi Phú Sĩ): đầu trang, trang chủ, biểu tượng app.
+
+Danh sách file trong app (16):
+  index.html, sw.js, manifest.webmanifest, logo.png,
+  app-180.png, app-192.png, app-512.png,
+  nihongo.html, english.html,
+  autocad.js, revit.js, civil3d.js, solidworks.js, excel.js,
+  acrobat.js, msproject.js
